@@ -1,0 +1,191 @@
+@import "tailwindcss";
+
+
+/* @tailwind base;
+@tailwind components; 
+@tailwind utilities; */
+
+
+
+
+
+
+/* *{
+  padding: 0;
+  margin: 0;
+ 
+}
+.header{
+  
+  background-color: hwb(256 1% 78% / 0.753);
+  display: flex;
+  gap: 10px; 
+  align-items: center;
+  justify-content: space-between;
+  padding: 10px 20px;
+  
+}
+.gamelogo{
+  border-radius: 50%;
+  width: 7rem;
+ background-color: rgb(22, 114, 194);
+}
+.navmenu  {
+  
+  display: flex;
+  font-size: 20px; */
+  /* color: rgb(67, 87, 104); */
+  /* gap: 25px;
+  cursor: pointer;
+
+}
+a{
+text-decoration: dashed;
+font-size: 24px
+}
+a:hover{
+  color:rgb(240, 232, 232);
+  text-shadow: rgb(233, 225, 241); 
+  font-size: 28px
+}
+
+.menu{
+  display: flex;
+  align-items: center;
+  color: rgb(0, 255, 64); */
+  /* text-shadow: rgb(82, 51, 153); */
+/* }
+
+.menu:hover{
+  color: rgb(5, 5, 238);
+
+}
+.map{
+  display: flex;
+  gap:2rem;
+}
+.value{
+  background: gray;
+} */
+
+
+
+
+/*                                    body   tag */
+/* .search{
+  display: flex;
+  height: 2rem;
+  width: 2rem;
+}
+.thala{
+  padding: 0%;
+    margin: 0%;
+    background-color: #1b1646c5;
+    align-items: center;
+    
+    
+  }
+.imgprops{
+  width: 100%;
+  height: 25vh;
+}
+.secondthala{
+  display: flex;
+  flex-wrap: wrap;
+  row-gap: 3rem;
+  justify-content: space-between;
+
+} */
+
+
+/*                         props  com */
+/* .Props{
+  width: 20vw;  
+  border-radius: 2rem;
+  padding: 1rem;
+  background-color: rgba(6, 21, 68, 0.801);
+}
+.Props:hover{
+  background-color: rgb(8, 20, 83);
+  color: aliceblue;
+}
+
+.textprops{ */
+  /* font-size: 1.5rem; */
+  /* font: 20px 'Times New Roman';
+  color: rgb(162, 156, 199);
+}
+.textprops:hover{
+  font-family: 'Courier New', Courier, monospace;
+  color: rgb(242, 242, 245);
+}
+props.img{
+  background-color: brown;
+} */
+/*                           Rest  */
+/* .resthead{
+  padding: 5vh 15vw;
+}
+.resttitle{
+  text-align: center;
+  padding-bottom: 5vh;
+  font-size: 1.2rem;
+}
+.subresthead{
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+}
+.restmenutitle{
+  font-size: 1.3rem;
+  font-weight: bold;
+  background-color: rgb(134, 137, 139);
+  padding: 0.8rem 1rem;
+}
+.restmenu{
+  border-radius: 0.5rem;
+  background-color: rgb(114, 51, 103);
+}
+.restImgHead{
+  width: 15%;
+  display: flex;
+  justify-content: end;
+}
+.restImg{
+  width: 100%;
+  border-radius: 1.5rem;
+  height: 13vh;
+}
+.restmunuItem{
+display: flex;
+padding: 0.8rem;
+gap: 4rem;
+justify-content: space-between;
+border-radius: 2px solid rgb(70, 38, 73);
+
+}
+.details{
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 0.5re;
+  text-align: center;
+  
+}
+.addlable{
+  position: absolute;
+}
+.addlable:hover{
+  background-color: rgb(15, 56, 56);
+  border-radius: 10%;
+  color: aqua;
+  
+
+}
+.restmunuItemName{
+  font-weight: bold;
+
+}
+.restmunuItemDes{
+  font-style: italic;
+} */
